@@ -1,0 +1,1353 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sell Digital Products Online – अपना पहला Digital Product बनाएं और बेचना सीखें | Luckye</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Poppins + Noto Sans Devanagari -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Poppins"', '"Noto Sans Devanagari"', 'sans-serif'],
+                    },
+                    colors: {
+                        mintBg: '#F2FBF7',
+                        mintSoft: '#E6F7EF',
+                        mintBorder: '#D1FAE5',
+                        emeraldBrand: {
+                            500: '#10B981',
+                            600: '#059669',
+                            700: '#047857',
+                            800: '#065F46',
+                            900: '#064E3B',
+                        },
+                        creamGold: {
+                            50: '#FFFBEB',
+                            100: '#FEF3C7',
+                            200: '#FDE68A',
+                            500: '#F59E0B',
+                            600: '#D97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #F2FBF7;
+            background-image: 
+                radial-gradient(at 15% 10%, rgba(16, 185, 129, 0.09) 0px, transparent 45%),
+                radial-gradient(at 85% 25%, rgba(254, 243, 199, 0.55) 0px, transparent 50%),
+                radial-gradient(at 50% 80%, rgba(5, 150, 105, 0.06) 0px, transparent 55%);
+            color: #0F172A;
+            overflow-x: hidden;
+        }
+        .soft-card {
+            background: #FFFFFF;
+            border: 1.5px solid #D1FAE5;
+            box-shadow: 0 10px 30px rgba(5, 150, 105, 0.08);
+            transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+        }
+        .soft-card:hover {
+            border-color: #6EE7B7;
+            box-shadow: 0 14px 34px rgba(5, 150, 105, 0.13);
+        }
+        .pack-option-active {
+            border: 2px solid #059669 !important;
+            background: linear-gradient(135deg, #FFFFFF 0%, #ECFDF5 100%) !important;
+            box-shadow: 0 8px 22px rgba(5, 150, 105, 0.14);
+        }
+        .cta-pill-btn {
+            background: linear-gradient(90deg, #065F46 0%, #059669 55%, #10B981 100%);
+            box-shadow: 0 10px 24px rgba(5, 150, 105, 0.32);
+            position: relative;
+            overflow: hidden;
+        }
+        .cta-pill-btn:hover {
+            background: linear-gradient(90deg, #064E3B 0%, #047857 55%, #059669 100%);
+            transform: translateY(-2px);
+        }
+        .cta-pill-btn::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 50%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.35), transparent);
+            transform: skewX(-20deg);
+            animation: btnShine 3.2s infinite;
+        }
+        @keyframes btnShine {
+            0% { left: -100%; }
+            45% { left: 150%; }
+            100% { left: 150%; }
+        }
+        /* FAQ Accordion Smooth Transition */
+        .faq-body {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.35s ease-out;
+        }
+        .faq-box.open .faq-body {
+            max-height: 320px;
+        }
+        .faq-box.open .faq-arrow {
+            transform: rotate(180deg);
+        }
+        /* 3D Mockup Floating Effect */
+        @keyframes floatBook {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-6px); }
+        }
+        .float-mockup {
+            animation: floatBook 4s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-emeraldBrand-600 selection:text-white pb-24 md:pb-10">
+
+    <!-- 1. TOP ANNOUNCEMENT BAR -->
+    <div class="bg-emeraldBrand-900 text-white text-center py-2.5 px-3 text-xs sm:text-sm font-bold tracking-wide shadow-sm">
+        ✨ SPECIAL LAUNCH OFFER | Sell Digital Products Online <span class="text-creamGold-200">₹149 से शुरू</span> + 🎁 FREE BONUS ✨
+    </div>
+
+    <!-- 2. STICKY NAVIGATION HEADER -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-mintBorder shadow-xs">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+            <!-- Left: Live Viewer Pill + Brand Logo -->
+            <div class="flex items-center gap-3">
+                <div class="inline-flex items-center gap-1.5 bg-emerald-50 border border-emerald-200 px-3 py-1 rounded-full text-xs font-extrabold text-emeraldBrand-800 shadow-2xs">
+                    <span class="relative flex h-2.5 w-2.5">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+                    </span>
+                    <span>Live <span id="live-count">19</span></span>
+                </div>
+
+                <a href="#" class="flex items-center gap-2 font-extrabold text-base sm:text-lg text-emeraldBrand-900 tracking-tight">
+                    <span>📖</span>
+                    <span>Sell Digital Online</span>
+                </a>
+            </div>
+
+            <!-- Center: Section Anchor Links -->
+            <nav class="hidden md:flex items-center gap-5 text-xs sm:text-sm font-semibold text-slate-600">
+                <a href="#product-box" class="hover:text-emeraldBrand-600 transition flex items-center gap-1"><span>📘</span> Product</a>
+                <a href="#my-journey" class="hover:text-emeraldBrand-600 transition flex items-center gap-1"><span>🔥</span> My Journey</a>
+                <a href="#special-bonus" class="hover:text-emeraldBrand-600 transition flex items-center gap-1"><span>🎁</span> Bonus</a>
+                <a href="#reviews-section" class="hover:text-emeraldBrand-600 transition flex items-center gap-1"><span>⭐</span> Reviews</a>
+                <a href="#faq-section" class="hover:text-emeraldBrand-600 transition flex items-center gap-1"><span>❓</span> FAQ</a>
+                <a href="#about-me" class="hover:text-emeraldBrand-600 transition flex items-center gap-1"><span>👤</span> About Me</a>
+            </nav>
+
+            <!-- Right: Quick Scroll Icons -->
+            <div class="flex items-center gap-2.5">
+                <a href="#why-buy" title="Explore Guide Details" class="w-9 h-9 rounded-full bg-mintSoft hover:bg-emerald-100 text-emeraldBrand-800 flex items-center justify-center transition">
+                    <i class="fa-solid fa-magnifying-glass text-xs"></i>
+                </a>
+                <a href="#pack-selector" title="Choose Pack" class="w-9 h-9 rounded-full bg-emeraldBrand-600 hover:bg-emeraldBrand-700 text-white flex items-center justify-center transition relative shadow-sm">
+                    <i class="fa-solid fa-bag-shopping text-xs"></i>
+                    <span class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-creamGold-500 text-white text-[10px] font-extrabold flex items-center justify-center">1</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. HERO SECTION (2-COLUMN E-COMMERCE PRODUCT SHOWCASE + INTERACTIVE BUY BOX) -->
+    <main id="product-box" class="max-w-6xl mx-auto px-4 sm:px-6 pt-7 sm:pt-10 pb-14">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-8 items-start">
+
+            <!-- LEFT COLUMN: STICKY PRODUCT VISUAL STAGE + 4 MINI TRUST CARDS -->
+            <div class="lg:col-span-5 lg:sticky lg:top-24">
+                <div class="soft-card rounded-3xl p-4 sm:p-5 bg-gradient-to-b from-white via-mintBg to-emerald-50/70">
+                    <!-- Main Showcase Stage (Enlarged Image Frame + Clean Floating Callouts) -->
+                    <div class="relative rounded-2xl bg-gradient-to-br from-emerald-100/80 via-mintSoft to-creamGold-50 border border-emerald-200/80 px-3 pt-16 pb-12 sm:px-4 sm:pt-16 sm:pb-12 flex flex-col items-center justify-center overflow-hidden">
+                        
+                        <!-- Floating Top-Left Callout -->
+                        <div class="absolute top-3 left-3.5 text-left z-20 bg-white/85 backdrop-blur-xs border border-emerald-200/70 px-2.5 py-1.5 rounded-xl shadow-2xs">
+                            <span class="block text-xs sm:text-sm font-extrabold text-emeraldBrand-900 italic leading-tight">Complete</span>
+                            <span class="block text-xs sm:text-sm font-extrabold text-emeraldBrand-700 italic leading-tight">Step-by-Step</span>
+                            <span class="block text-xs sm:text-sm font-extrabold text-emeraldBrand-900 italic leading-tight">Guide</span>
+                        </div>
+
+                        <!-- Floating Top-Right Starburst Badge -->
+                        <div class="absolute top-2.5 right-3 w-20 h-20 sm:w-22 sm:h-22 rounded-full bg-white border-2 border-dashed border-emeraldBrand-500 shadow-md flex flex-col items-center justify-center text-center p-1.5 rotate-6 z-20">
+                            <span class="text-[9px] font-bold text-slate-500 uppercase">The</span>
+                            <span class="text-xs sm:text-sm font-extrabold text-emeraldBrand-700 leading-none">#1 Guide</span>
+                            <span class="text-[9px] font-bold text-slate-600 leading-tight mt-0.5">for Beginners</span>
+                        </div>
+
+                        <!-- =====================================================================
+                             HERO PRODUCT IMAGE: Paste your image path/URL inside src="..."
+                             (e.g., src="images/hero-product.png" or src="https://...")
+                        ===================================================================== -->
+                        <div class="relative z-10 w-full flex flex-col items-center">
+                            <img 
+                                src="2.png" 
+                                alt="Sell PDF Online - Step by Step Guide" 
+                                class="w-full max-w-[300px] sm:max-w-[340px] h-auto object-contain float-mockup drop-shadow-[0_22px_30px_rgba(6,78,59,0.35)]"
+                            />
+
+                            <!-- 3D Pedestal Base -->
+                            <div class="w-64 sm:w-72 h-5 rounded-full bg-gradient-to-r from-emerald-300 via-emerald-500 to-emerald-300 opacity-75 blur-[1px] -mt-2 shadow-lg"></div>
+                        </div>
+
+                        <!-- Floating Bottom-Right Yellow/Cream Callout -->
+                        <div class="absolute bottom-3 right-3 bg-creamGold-100 border border-creamGold-500/50 px-3.5 py-1.5 rounded-xl shadow-sm -rotate-2 z-20 text-center">
+                            <span class="block text-xs font-extrabold text-emeraldBrand-900 leading-tight">Start Earning</span>
+                            <span class="block text-xs font-extrabold text-creamGold-600 leading-tight">Online! 🚀</span>
+                        </div>
+                    </div>
+
+                    <!-- 4 Mini Trust Icon Cards Below Mockup -->
+                    <div class="grid grid-cols-4 gap-2 sm:gap-2.5 mt-4">
+                        <div class="bg-white border border-mintBorder rounded-2xl p-2.5 text-center shadow-2xs">
+                            <div class="w-8 h-8 mx-auto rounded-xl bg-mintSoft text-emeraldBrand-700 flex items-center justify-center text-sm mb-1.5">
+                                📘
+                            </div>
+                            <p class="text-[10px] sm:text-[11px] font-extrabold text-slate-800 leading-tight">PDF / Digital</p>
+                            <p class="text-[9px] text-slate-500 leading-tight mt-0.5">(Instant Kit)</p>
+                        </div>
+
+                        <div class="bg-white border border-mintBorder rounded-2xl p-2.5 text-center shadow-2xs">
+                            <div class="w-8 h-8 mx-auto rounded-xl bg-creamGold-50 text-creamGold-600 flex items-center justify-center text-sm mb-1.5">
+                                ⚡
+                            </div>
+                            <p class="text-[10px] sm:text-[11px] font-extrabold text-slate-800 leading-tight">Instant</p>
+                            <p class="text-[9px] text-slate-500 leading-tight mt-0.5">Access</p>
+                        </div>
+
+                        <div class="bg-white border border-mintBorder rounded-2xl p-2.5 text-center shadow-2xs">
+                            <div class="w-8 h-8 mx-auto rounded-xl bg-mintSoft text-emeraldBrand-700 flex items-center justify-center text-sm mb-1.5">
+                                🔒
+                            </div>
+                            <p class="text-[10px] sm:text-[11px] font-extrabold text-slate-800 leading-tight">Secure</p>
+                            <p class="text-[9px] text-slate-500 leading-tight mt-0.5">Checkout</p>
+                        </div>
+
+                        <div class="bg-white border border-mintBorder rounded-2xl p-2.5 text-center shadow-2xs">
+                            <div class="w-8 h-8 mx-auto rounded-xl bg-creamGold-50 text-creamGold-600 flex items-center justify-center text-sm mb-1.5">
+                                💳
+                            </div>
+                            <p class="text-[10px] sm:text-[11px] font-extrabold text-slate-800 leading-tight">One-Time</p>
+                            <p class="text-[9px] text-slate-500 leading-tight mt-0.5">Payment</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT COLUMN: HIGH-CONVERTING E-COMMERCE BUY BOX -->
+            <div class="lg:col-span-7">
+                <div class="soft-card rounded-3xl p-5 sm:p-8">
+
+                    <!-- Urgency Timer + Reviews Pill Row -->
+                    <div class="flex flex-wrap items-center gap-2.5 mb-3.5">
+                        <div class="inline-flex items-center gap-1.5 bg-creamGold-100 border border-creamGold-200 text-creamGold-600 px-3 py-1 rounded-full text-xs font-extrabold">
+                            <span>⏳ ऑफर खत्म होने में:</span>
+                            <span id="countdown-clock" class="font-mono text-emeraldBrand-900">03:27:50</span>
+                        </div>
+                        <a href="#reviews-section" class="inline-flex items-center gap-1.5 bg-emerald-50 border border-emerald-200 text-emeraldBrand-800 px-3 py-1 rounded-full text-xs font-bold hover:bg-emerald-100 transition">
+                            <span class="text-creamGold-500 js-avg-stars">★★★★★</span>
+                            <span><span class="js-avg-num">5.0</span> · <span class="js-rev-count">19</span> Reviews</span>
+                        </a>
+                    </div>
+
+                    <!-- Main Hindi + English Product Headline -->
+                    <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-snug mb-3">
+                        🚀 <span class="text-emeraldBrand-700">Sell Digital Products Online</span> – अपना पहला Digital Product बनाएं और बेचना सीखें!
+                    </h1>
+
+                    <!-- Subtitle -->
+                    <p class="text-slate-600 text-xs sm:text-sm leading-relaxed mb-4">
+                        📘 <strong class="text-slate-800">Step-by-Step Complete Guide + 100+ Digital Products</strong> – Idea से लेकर <span class="text-emeraldBrand-700 font-bold underline decoration-emerald-300">First Sale</span> तक का पूरा Process आसान भाषा में सीखें।
+                    </p>
+
+                    <!-- 4 Feature Pills -->
+                    <div class="flex flex-wrap items-center gap-2 mb-5">
+                        <span class="inline-flex items-center gap-1 bg-mintSoft border border-mintBorder text-emeraldBrand-900 text-[11px] font-bold px-2.5 py-1 rounded-full">⚡ Instant Access</span>
+                        <span class="inline-flex items-center gap-1 bg-mintSoft border border-mintBorder text-emeraldBrand-900 text-[11px] font-bold px-2.5 py-1 rounded-full">📘 PDF / Digital Bundle</span>
+                        <span class="inline-flex items-center gap-1 bg-mintSoft border border-mintBorder text-emeraldBrand-900 text-[11px] font-bold px-2.5 py-1 rounded-full">🔒 Secure Payment</span>
+                        <span class="inline-flex items-center gap-1 bg-creamGold-100 border border-creamGold-200 text-creamGold-600 text-[11px] font-bold px-2.5 py-1 rounded-full">🎁 Free Bonus Included</span>
+                    </div>
+
+                    <!-- Dynamic Price Row -->
+                    <div class="flex items-center gap-3 mb-4">
+                        <span id="display-price" class="text-3xl sm:text-4xl font-extrabold text-emeraldBrand-700">₹199</span>
+                        <span id="display-old-price" class="text-lg sm:text-xl text-slate-400 line-through font-semibold">₹1,499</span>
+                        <span class="bg-emerald-100 text-emeraldBrand-800 text-xs font-extrabold px-3 py-1 rounded-full">One-Time</span>
+                    </div>
+
+                    <!-- Primary Pill CTA Button -->
+                    <a id="primary-checkout-btn" href="https://superprofile.bio/vp/S4AX9BYO" target="_blank" rel="noopener noreferrer" class="cta-pill-btn w-full py-3.5 sm:py-4 px-6 rounded-full text-white font-extrabold text-base sm:text-lg flex items-center justify-between transition mb-5">
+                        <span class="w-7"></span>
+                        <span class="flex items-center gap-2">
+                            <span>👉 मुझे यह गाइड चाहिए</span>
+                            <span id="btn-price-tag" class="bg-white/20 text-white text-xs px-2.5 py-0.5 rounded-full">₹199</span>
+                        </span>
+                        <span class="w-8 h-8 rounded-full bg-white text-emeraldBrand-700 flex items-center justify-center text-sm shadow-xs">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </span>
+                    </a>
+
+                    <!-- Mini Interactive Description / Benefits Tabs -->
+                    <div class="mb-5">
+                        <div class="flex items-center gap-5 border-b border-slate-200 text-xs sm:text-sm font-bold mb-3">
+                            <button type="button" id="tab-desc-btn" onclick="switchMiniTab('desc')" class="pb-2 border-b-2 border-emeraldBrand-600 text-emeraldBrand-700 flex items-center gap-1.5">
+                                <span>📘</span> Description
+                            </button>
+                            <button type="button" id="tab-ben-btn" onclick="switchMiniTab('ben')" class="pb-2 border-b-2 border-transparent text-slate-500 hover:text-emeraldBrand-700 flex items-center gap-1.5">
+                                <span>✨</span> Benefits
+                            </button>
+                        </div>
+
+                        <!-- Tab 1: Description -->
+                        <div id="tab-desc-content" class="bg-mintSoft/80 border border-mintBorder rounded-2xl p-4 text-xs sm:text-sm text-slate-700 space-y-2.5 leading-relaxed">
+                            <p>
+                                📘 <strong>अपना पहला Digital Product बनाएं और बेचें!</strong> – Sell Digital Products Online Step by Step Complete Guide! शुरुआत से लेकर पहली बिक्री तक का पूरा तरीका आसान हिंदी + English भाषा में। 🚀
+                            </p>
+                            <p class="text-emeraldBrand-900 font-medium">
+                                🎁 <strong>Bonus:</strong> दोनों Packs के साथ <em>Launch Your First Meta Ad Campaign (Complete Campaign Setup & Testing Blueprint – 14 Page PDF Workbook)</em> बिल्कुल Free!
+                            </p>
+                        </div>
+
+                        <!-- Tab 2: Benefits -->
+                        <div id="tab-ben-content" class="hidden bg-creamGold-50 border border-creamGold-200 rounded-2xl p-4 text-xs sm:text-sm text-slate-700 space-y-2 leading-relaxed">
+                            <p>✅ <strong>Zero Stock & Zero Shipping:</strong> एक बार Digital Product बनाएं या हमारे 100+ Ready Products यूज़ करें और बार-बार 100% Profit कमाएं।</p>
+                            <p>✅ <strong>Mobile-Friendly Blueprint:</strong> बिना लैपटॉप के भी अपने Smartphone से पूरा Setup, Reels Promotion और Ads चलाना सीखें।</p>
+                        </div>
+                    </div>
+
+                    <!-- INTERACTIVE 2-PACK RADIO SELECTOR (₹149 vs ₹199) -->
+                    <div id="pack-selector" class="mb-4">
+                        <div class="flex items-center gap-2 text-xs sm:text-sm font-extrabold text-slate-800 mb-3">
+                            <span>👉 अपना Pack चुनें</span>
+                            <span class="text-emeraldBrand-700 bg-emerald-100 px-2.5 py-0.5 rounded-full text-xs">2 Options</span>
+                        </div>
+
+                        <div class="space-y-3">
+                            <!-- OPTION 1: ₹149 STARTER PACK -->
+                            <div id="pack-card-149" onclick="selectPack(149)" class="cursor-pointer rounded-2xl border border-slate-200 bg-white p-4 transition flex items-start justify-between gap-3 hover:border-emerald-400">
+                                <div class="flex items-start gap-3">
+                                    <div class="mt-1">
+                                        <span id="radio-149" class="w-5 h-5 rounded-full border-2 border-slate-300 flex items-center justify-center">
+                                            <span class="w-2.5 h-2.5 rounded-full bg-emeraldBrand-600 hidden"></span>
+                                        </span>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-xs sm:text-sm font-extrabold text-slate-900">
+                                            📘 Starter Pack – Sell Digital Products Online
+                                        </h3>
+                                        <p class="text-[11px] sm:text-xs text-slate-600 mt-0.5">
+                                            Step-by-Step Complete Guide (PDF / eBook)
+                                        </p>
+                                        <p class="text-[11px] font-bold text-emeraldBrand-700 mt-1">
+                                            🎁 + Bonus: Launch Your First Meta Ad Campaign
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="text-right shrink-0">
+                                    <span class="block text-base sm:text-lg font-extrabold text-emeraldBrand-700">₹149</span>
+                                    <span class="block text-xs text-slate-400 line-through">₹999</span>
+                                </div>
+                            </div>
+
+                            <!-- OPTION 2: ₹199 COMPLETE PRO BUNDLE (DEFAULT SELECTED) -->
+                            <div id="pack-card-199" onclick="selectPack(199)" class="pack-option-active cursor-pointer rounded-2xl p-4 transition flex items-start justify-between gap-3 relative">
+                                <span class="absolute -top-2.5 right-4 bg-creamGold-500 text-white text-[10px] font-extrabold uppercase px-2.5 py-0.5 rounded-full shadow-2xs">
+                                    ⭐ Best Value
+                                </span>
+                                <div class="flex items-start gap-3">
+                                    <div class="mt-1">
+                                        <span id="radio-199" class="w-5 h-5 rounded-full border-2 border-emeraldBrand-600 flex items-center justify-center">
+                                            <span class="w-2.5 h-2.5 rounded-full bg-emeraldBrand-600"></span>
+                                        </span>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-xs sm:text-sm font-extrabold text-slate-900">
+                                            🚀 Complete Bundle + 100+ Digital Products & Top 10 Niches
+                                        </h3>
+                                        <p class="text-[11px] sm:text-xs text-slate-600 mt-0.5">
+                                            Complete Guide + 100+ Ready Digital Products + Ad Creatives & Strategies
+                                        </p>
+                                        <p class="text-[11px] font-bold text-emeraldBrand-700 mt-1">
+                                            🎁 + Bonus: Meta Ad Campaign Blueprint + High-Converting Hooks
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="text-right shrink-0">
+                                    <span class="block text-base sm:text-lg font-extrabold text-emeraldBrand-700">₹199</span>
+                                    <span class="block text-xs text-slate-400 line-through">₹1,499</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Free Bonus Highlight Strip -->
+                    <div class="rounded-2xl border border-dashed border-emeraldBrand-500 bg-creamGold-50/90 p-3.5 flex items-center gap-3 mb-4">
+                        <div class="w-11 h-12 rounded-xl bg-emeraldBrand-900 text-white flex flex-col items-center justify-center shrink-0 text-center p-1 shadow-xs">
+                            <span class="text-[8px] font-bold text-creamGold-200 uppercase">META ADS</span>
+                            <span class="text-xs font-extrabold leading-none mt-0.5">FREE</span>
+                        </div>
+                        <div class="text-xs">
+                            <p class="font-extrabold text-emeraldBrand-900">
+                                🎁 FREE BONUS – दोनों Packs में Included
+                            </p>
+                            <p class="text-slate-600 font-medium mt-0.5">
+                                Launch Your First Meta Ad Campaign (14-Page PDF Workbook)
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Secondary Buy Now Button -->
+                    <a id="secondary-checkout-btn" href="https://superprofile.bio/vp/S4AX9BYO" target="_blank" rel="noopener noreferrer" class="w-full py-3.5 px-6 rounded-2xl bg-emeraldBrand-700 hover:bg-emeraldBrand-800 text-white font-extrabold text-base sm:text-lg flex items-center justify-center gap-2 shadow-lg shadow-emerald-600/20 transition mb-3">
+                        <span>🔽 Buy Now – <span id="sec-btn-price">₹199</span> 👋</span>
+                    </a>
+
+                    <!-- Secure Checkout Note -->
+                    <p class="text-center text-[11px] sm:text-xs text-slate-600 flex items-center justify-center gap-1.5 mb-3">
+                        <i class="fa-solid fa-circle-check text-emeraldBrand-600"></i>
+                        <span>🔒 <strong>Secure checkout</strong> – Payment पूरा होते ही Download Access मिल जाता है।</span>
+                    </p>
+
+                    <!-- Payment Mode Badges Row -->
+                    <div class="border border-slate-200 rounded-xl py-2.5 px-3 flex flex-wrap items-center justify-center gap-2 sm:gap-3 bg-slate-50/70 mb-4">
+                        <span class="px-2.5 py-1 rounded-md bg-purple-600 text-white text-[10px] font-extrabold">PhonePe</span>
+                        <span class="px-2.5 py-1 rounded-md bg-white border border-slate-200 text-slate-800 text-[10px] font-extrabold"><span class="text-blue-600">G</span> Pay</span>
+                        <span class="px-2.5 py-1 rounded-md bg-sky-500 text-white text-[10px] font-extrabold">Paytm</span>
+                        <span class="px-2.5 py-1 rounded-md bg-emerald-700 text-white text-[10px] font-extrabold">BHIM UPI</span>
+                        <span class="px-2.5 py-1 rounded-md bg-slate-800 text-white text-[10px] font-extrabold">Net Banking</span>
+                        <span class="px-2.5 py-1 rounded-md bg-blue-900 text-white text-[10px] font-extrabold">VISA</span>
+                        <span class="px-2.5 py-1 rounded-md bg-amber-600 text-white text-[10px] font-extrabold">Mastercard</span>
+                    </div>
+
+                    <!-- 4-Step Mini Process Bar -->
+                    <div class="grid grid-cols-4 gap-2 mb-4">
+                        <div class="bg-mintSoft border border-mintBorder rounded-xl p-2 text-center">
+                            <span class="text-base block">💡</span>
+                            <span class="text-[10px] font-bold text-emeraldBrand-900 block mt-0.5">Product Idea</span>
+                        </div>
+                        <div class="bg-mintSoft border border-mintBorder rounded-xl p-2 text-center">
+                            <span class="text-base block">🛠️</span>
+                            <span class="text-[10px] font-bold text-emeraldBrand-900 block mt-0.5">Easy Process</span>
+                        </div>
+                        <div class="bg-mintSoft border border-mintBorder rounded-xl p-2 text-center">
+                            <span class="text-base block">💰</span>
+                            <span class="text-[10px] font-bold text-emeraldBrand-900 block mt-0.5">Payment Setup</span>
+                        </div>
+                        <div class="bg-mintSoft border border-mintBorder rounded-xl p-2 text-center">
+                            <span class="text-base block">🚀</span>
+                            <span class="text-[10px] font-bold text-emeraldBrand-900 block mt-0.5">Start Selling</span>
+                        </div>
+                    </div>
+
+                    <!-- 4 Checkmark Summary Box -->
+                    <div class="border border-mintBorder rounded-2xl p-3.5 bg-white grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-bold text-slate-800">
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-circle-check text-emeraldBrand-600"></i>
+                            <span>Find Profitable Niches</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-circle-check text-emeraldBrand-600"></i>
+                            <span>Create Digital Products</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-circle-check text-emeraldBrand-600"></i>
+                            <span>Set Up & Market Your Product</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-circle-check text-emeraldBrand-600"></i>
+                            <span>Get Your First Sale</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- 4. SECTION: "🤔 आपको यह Guide क्यों खरीदनी चाहिए?" (5-CARD LAYOUT FROM SCREENSHOT 2) -->
+    <section id="why-buy" class="max-w-5xl mx-auto px-4 sm:px-6 py-12">
+        <div class="text-center mb-10">
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-emeraldBrand-900">
+                🤔 आपको यह Guide क्यों खरीदनी चाहिए?
+            </h2>
+            <p class="text-[11px] font-extrabold uppercase tracking-[0.2em] text-emeraldBrand-600 mt-1.5">
+                WHY SHOULD YOU BUY THIS GUIDE?
+            </p>
+        </div>
+
+        <!-- Top 3 Cards (01, 02, 03) -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-5">
+            <!-- Card 01 -->
+            <div class="soft-card rounded-2xl p-5 flex items-start gap-3.5">
+                <div class="w-11 h-11 rounded-xl bg-mintSoft border border-mintBorder flex items-center justify-center text-xl shrink-0 shadow-2xs">
+                    🌱
+                </div>
+                <div>
+                    <span class="text-[11px] font-extrabold text-emeraldBrand-600">01</span>
+                    <h3 class="text-sm font-extrabold text-slate-900 leading-snug mb-1.5">
+                        बिना किसी Experience के शुरुआत करें <span class="text-emeraldBrand-700">(Start From Zero)</span>
+                    </h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        अगर आपको Digital Product Business के बारे में कुछ भी नहीं पता, तो यह Guide आपको बिल्कुल शुरुआत से Step-by-Step समझाएगी कि अपना पहला Digital Product कैसे बनाना और बेचना है।
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 02 -->
+            <div class="soft-card rounded-2xl p-5 flex items-start gap-3.5">
+                <div class="w-11 h-11 rounded-xl bg-creamGold-50 border border-creamGold-200 flex items-center justify-center text-xl shrink-0 shadow-2xs">
+                    💰
+                </div>
+                <div>
+                    <span class="text-[11px] font-extrabold text-emeraldBrand-600">02</span>
+                    <h3 class="text-sm font-extrabold text-slate-900 leading-snug mb-1.5">
+                        कम Investment में अपना Online Business शुरू करें
+                    </h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        बिना किसी Stock, Packaging या Shipping के Digital Products बेचने का तरीका सीखें और कम Investment में अपना Online Business शुरू करने की समझ विकसित करें।
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 03 -->
+            <div class="soft-card rounded-2xl p-5 flex items-start gap-3.5">
+                <div class="w-11 h-11 rounded-xl bg-mintSoft border border-mintBorder flex items-center justify-center text-xl shrink-0 shadow-2xs">
+                    🎯
+                </div>
+                <div>
+                    <span class="text-[11px] font-extrabold text-emeraldBrand-600">03</span>
+                    <h3 class="text-sm font-extrabold text-slate-900 leading-snug mb-1.5">
+                        10 Profitable Digital Product Niches + 100+ Products
+                    </h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        जानिए 10 ऐसे Digital Product Niches जिनमें Online Market Potential है और अपने लिए सही Product Idea कैसे चुनें।
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom 2 Centered Wider Cards (04, 05) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5 max-w-4xl mx-auto">
+            <!-- Card 04 -->
+            <div class="soft-card rounded-2xl p-5 flex items-start gap-3.5">
+                <div class="w-11 h-11 rounded-xl bg-creamGold-50 border border-creamGold-200 flex items-center justify-center text-xl shrink-0 shadow-2xs">
+                    📣
+                </div>
+                <div>
+                    <span class="text-[11px] font-extrabold text-emeraldBrand-600">04</span>
+                    <h3 class="text-sm font-extrabold text-slate-900 leading-snug mb-1.5">
+                        Customers कैसे लाएं और Sales कैसे करें? <span class="text-emeraldBrand-700">(Marketing & Sales Strategies)</span>
+                    </h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        सिर्फ Product बनाना ही काफी नहीं है। इस Guide में सीखें कि सही Customers तक कैसे पहुंचें, Social Media Marketing कैसे करें, Product Promotion कैसे करें, Sales Funnel कैसे समझें और Online Sales बढ़ाने के लिए कौन-सी Marketing Strategies इस्तेमाल की जा सकती हैं।
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 05 -->
+            <div class="soft-card rounded-2xl p-5 flex items-start gap-3.5">
+                <div class="w-11 h-11 rounded-xl bg-mintSoft border border-mintBorder flex items-center justify-center text-xl shrink-0 shadow-2xs">
+                    ⚡
+                </div>
+                <div>
+                    <span class="text-[11px] font-extrabold text-emeraldBrand-600">05</span>
+                    <h3 class="text-sm font-extrabold text-slate-900 leading-snug mb-1.5">
+                        Instant Access और One-Time Payment
+                    </h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        Payment पूरा होते ही Download Access मिल जाता है – सिर्फ एक बार Payment, कोई Monthly Subscription नहीं।
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4.5. DEDICATED SECTION: "🔥 My Journey – From ₹120 to ₹1,20,000!" (PLACED IMMEDIATELY AFTER WHY BUY) -->
+    <section id="my-journey" class="max-w-4xl mx-auto px-4 sm:px-6 py-10">
+        <div class="soft-card rounded-3xl p-6 sm:p-9 bg-gradient-to-br from-white via-emerald-50/70 to-creamGold-50/80 border-2 border-emerald-200 relative overflow-hidden">
+            <!-- Top Badge -->
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+                <span class="inline-flex items-center gap-1.5 bg-emeraldBrand-900 text-creamGold-200 text-xs font-extrabold px-3.5 py-1.5 rounded-full shadow-2xs">
+                    <span>🔥 REAL CREATOR STORY</span>
+                </span>
+                <div class="inline-flex items-center gap-2 bg-white border border-emerald-200 px-3 py-1 rounded-full text-xs font-extrabold text-emeraldBrand-800">
+                    <span>₹120/Day</span>
+                    <span class="text-creamGold-600">➔</span>
+                    <span class="text-emeraldBrand-700">₹1,20,000/Month 🚀</span>
+                </div>
+            </div>
+
+            <!-- Heading -->
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-emeraldBrand-900 leading-snug mb-4">
+                🔥 My Journey – From ₹120 to ₹1,20,000!
+            </h2>
+
+            <!-- User's Exact Hindi Journey Story -->
+            <div class="space-y-3.5 text-xs sm:text-base text-slate-700 leading-relaxed">
+                <p>
+                    मैंने <strong class="text-slate-900">Digital Products Selling और Dropshipping</strong> से अपनी शुरुआत की थी। मुझे याद है, जब मैंने एक दिन सिर्फ <span class="bg-creamGold-100 text-emeraldBrand-900 font-extrabold px-2 py-0.5 rounded-md">₹120 कमाए थे</span> और मेरे दोस्त ने ₹80 कमाने पर मेरा मजाक उड़ाया था। उसकी वह हँसी मैंने अपनी Motivation बना ली।
+                </p>
+                <p>
+                    आज अपनी मेहनत, सीखने और लगातार Experiments करने के बाद मैं लगभग <span class="bg-emerald-100 text-emeraldBrand-900 font-extrabold px-2 py-0.5 rounded-md">₹1,20,000 प्रति महीने</span> की कमाई के स्तर तक पहुँचा हूँ।
+                </p>
+                <p>
+                    अब मैं अपना पूरा Experience, <strong class="text-slate-900">100+ Digital Products, Ad Creatives और Marketing Strategies</strong> आपके साथ शेयर कर रहा हूँ, ताकि आप भी अपना Digital Business शुरू कर सकें।
+                </p>
+                <div class="bg-white/90 border-l-4 border-emeraldBrand-600 rounded-r-2xl p-4 shadow-2xs">
+                    <p class="font-extrabold text-emeraldBrand-900 text-sm sm:text-base">
+                        मैं आपको Resources और Guidance दूँगा, शुरुआत आपको करनी है! 🚀
+                    </p>
+                    <p class="text-sm font-extrabold text-emeraldBrand-700 mt-1.5">
+                        ❤️ – Luckye
+                    </p>
+                </div>
+            </div>
+
+            <!-- Action CTA inside Journey Card -->
+            <div class="mt-6 pt-5 border-t border-emerald-200/70 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div class="text-center sm:text-left">
+                    <p class="text-xs font-extrabold text-slate-800">आज ही अपनी Digital Journey की शुरुआत करें 👇</p>
+                    <p class="text-[11px] text-slate-600">Starter Pack ₹149 या Complete Pro Bundle ₹199 चुनें</p>
+                </div>
+                <a href="#pack-selector" class="cta-pill-btn px-6 py-3 rounded-full text-white font-extrabold text-xs sm:text-sm inline-flex items-center gap-2 shrink-0">
+                    <span>👉 अपना Pack चुनें (₹149 / ₹199)</span>
+                    <i class="fa-solid fa-arrow-up text-xs"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. SECTION: "🎁 Special Bonus – बिल्कुल Free!" (EXACT MATCH TO SCREENSHOT 3) -->
+    <section id="special-bonus" class="max-w-4xl mx-auto px-4 sm:px-6 py-12">
+        <div class="text-center mb-8">
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-emeraldBrand-900">
+                🎁 Special Bonus – बिल्कुल Free!
+            </h2>
+            <p class="text-[11px] font-extrabold uppercase tracking-[0.18em] text-emeraldBrand-600 mt-1.5">
+                INCLUDED WITH BOTH PACKS (₹149 & ₹199)
+            </p>
+        </div>
+
+        <div class="soft-card rounded-3xl p-6 sm:p-8 relative pt-9">
+            <!-- Top Floating Gold Badge -->
+            <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-gradient-to-r from-creamGold-500 to-amber-500 text-white text-[11px] font-extrabold uppercase tracking-wider px-4 py-1 rounded-full shadow-md whitespace-nowrap">
+                🎁 FREE BONUS
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+                <!-- Left: Bonus Workbook Cover Image Slot -->
+                <div class="md:col-span-5 flex flex-col items-center">
+                    <!-- =====================================================================
+                         BONUS WORKBOOK IMAGE: Paste your image path/URL inside src="..."
+                         (e.g., src="images/meta-ads-bonus.png" or src="https://...")
+                    ===================================================================== -->
+                    <img 
+                        src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='460' viewBox='0 0 360 460'%3E%3Cdefs%3E%3ClinearGradient id='bbg' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%230F172A'/%3E%3Cstop offset='50%25' stop-color='%23064E3B'/%3E%3Cstop offset='100%25' stop-color='%230F172A'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='360' height='460' rx='24' fill='url(%23bbg)' stroke='%2334D399' stroke-width='4'/%3E%3Crect x='75' y='30' width='210' height='26' rx='13' fill='%23F59E0B'/%3E%3Ctext x='180' y='47' font-family='sans-serif' font-size='11' font-weight='800' fill='%230F172A' text-anchor='middle'%3ETraining Workbook %E2%80%A2 Beginner Friendly%3C/text%3E%3Ctext x='180' y='88' font-family='sans-serif' font-size='13' font-weight='700' fill='%23A7F3D0' text-anchor='middle'%3E%F0%9F%93%98 Facebook   %E2%80%A2   %F0%9F%93%B8 Instagram%3C/text%3E%3Ctext x='180' y='145' font-family='sans-serif' font-size='28' font-weight='900' fill='%23FFFFFF' text-anchor='middle'%3ELAUNCH YOUR%3C/text%3E%3Ctext x='180' y='182' font-family='sans-serif' font-size='28' font-weight='900' fill='%23FFFFFF' text-anchor='middle'%3EFIRST META AD%3C/text%3E%3Ctext x='180' y='218' font-family='sans-serif' font-size='28' font-weight='900' fill='%23FDE68A' text-anchor='middle'%3ECAMPAIGN%3C/text%3E%3Crect x='34' y='244' width='292' height='40' rx='10' fill='%2310B981' fill-opacity='0.28' stroke='%236EE7B7' stroke-opacity='0.5'/%3E%3Ctext x='180' y='269' font-family='sans-serif' font-size='12' font-weight='700' fill='%23D1FAE5' text-anchor='middle'%3E%E2%9A%A1 Complete Setup %26amp; Testing Blueprint%3C/text%3E%3Ctext x='180' y='322' font-family='sans-serif' font-size='13' fill='%23CBD5E1' text-anchor='middle'%3E14-Page Step-by-Step Training Guide%3C/text%3E%3Ctext x='180' y='344' font-family='sans-serif' font-size='13' fill='%23FDE68A' text-anchor='middle'%3E(%E0%A4%B8%E0%A4%B0%E0%A4%B2 %E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80 %2B English) %E2%AD%90%3C/text%3E%3Crect x='34' y='376' width='292' height='44' rx='12' fill='%23FFFFFF' fill-opacity='0.1'/%3E%3Ctext x='180' y='403' font-family='sans-serif' font-size='12' font-weight='700' fill='%23FFFFFF' text-anchor='middle'%3E%F0%9F%8E%AF Setup  |  %F0%9F%A7%AA Testing  |  %F0%9F%93%88 ROAS%3C/text%3E%3C/svg%3E" 
+                        alt="Launch Your First Meta Ad Campaign Bonus Workbook" 
+                        class="w-full max-w-[270px] sm:max-w-[290px] h-auto rounded-2xl shadow-xl border-2 border-emerald-200 object-contain"
+                    />
+                </div>
+
+                <!-- Right: Bonus Details & Stacked Bars -->
+                <div class="md:col-span-7">
+                    <h3 class="text-lg sm:text-xl font-extrabold text-emeraldBrand-900 mb-2">
+                        📣 Launch Your First Meta Ad Campaign
+                    </h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4">
+                        🧩 Complete Campaign Setup & Testing Blueprint – Facebook & Instagram Ads सीखने के लिए Beginner-Friendly 14 Page Training Workbook (सरल हिंदी + English).
+                    </p>
+
+                    <div class="space-y-2.5 mb-4">
+                        <div class="bg-mintSoft/90 border border-mintBorder rounded-xl px-3.5 py-2.5 text-xs font-bold text-slate-800 flex items-center gap-2.5">
+                            <span>🎯</span>
+                            <span>Campaign Structure, Objective और Audience Targeting</span>
+                        </div>
+                        <div class="bg-mintSoft/90 border border-mintBorder rounded-xl px-3.5 py-2.5 text-xs font-bold text-slate-800 flex items-center gap-2.5">
+                            <span>💸</span>
+                            <span>Budget, Creative और Ad Copy Formula</span>
+                        </div>
+                        <div class="bg-mintSoft/90 border border-mintBorder rounded-xl px-3.5 py-2.5 text-xs font-bold text-slate-800 flex items-center gap-2.5">
+                            <span>🧪</span>
+                            <span>Testing Blueprint – Winner Ad कैसे ढूंढें</span>
+                        </div>
+                        <div class="bg-mintSoft/90 border border-mintBorder rounded-xl px-3.5 py-2.5 text-xs font-bold text-slate-800 flex items-center gap-2.5">
+                            <span>📊</span>
+                            <span>CTR, CPC, CPM, ROAS समझें + Launch Checklist ✅</span>
+                        </div>
+                    </div>
+
+                    <div class="inline-flex items-center gap-1.5 bg-emerald-50 border border-emerald-300 text-emeraldBrand-800 text-xs font-extrabold px-3.5 py-1.5 rounded-full">
+                        <span>✅ ₹149 Pack और ₹199 Pack – दोनों में Included</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. SECTION: "⭐ Customer Reviews 💬" (EXACT 6-CARD 3x2 GRID FROM SCREENSHOT 3) -->
+    <section id="reviews-section" class="max-w-5xl mx-auto px-4 sm:px-6 py-12">
+        <div class="text-center mb-9">
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-emeraldBrand-900">
+                ⭐ Customer Reviews 💬
+            </h2>
+            <div class="inline-flex items-center gap-2 mt-2">
+                <span class="text-creamGold-500 text-sm js-avg-stars">★★★★★</span>
+                <span class="bg-emerald-100 text-emeraldBrand-800 text-xs font-extrabold px-3 py-0.5 rounded-full"><span class="js-avg-num">5.0</span> · <span class="js-rev-count">19</span> Reviews</span>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <!-- Review 1 -->
+            <div class="soft-card rounded-2xl p-5 flex flex-col justify-between">
+                <div>
+                    <div class="text-creamGold-500 text-xs mb-2.5">★★★★★</div>
+                    <p class="text-xs text-slate-700 leading-relaxed mb-4">
+                        🙌 "मुझे पहले समझ नहीं आ रहा था कि अपना पहला digital product कैसे बनाऊँ और कहाँ से शुरुआत करूँ। इस guide ने मुझे पूरा process simple तरीके से समझाया। Beginner के लिए काफी helpful है।"
+                    </p>
+                </div>
+                <div class="flex items-center gap-2.5 pt-2 border-t border-slate-100">
+                    <div class="w-8 h-8 rounded-full bg-emeraldBrand-700 text-white font-extrabold text-xs flex items-center justify-center">RS</div>
+                    <span class="text-xs font-extrabold text-slate-900">Rahul Sharma</span>
+                </div>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="soft-card rounded-2xl p-5 flex flex-col justify-between">
+                <div>
+                    <div class="text-creamGold-500 text-xs mb-2.5">★★★★★</div>
+                    <p class="text-xs text-slate-700 leading-relaxed mb-4">
+                        😊 "अगर आप digital products के बारे में बिल्कुल beginner हैं, तो यह guide आपको काफी चीजें समझने में मदद कर सकती है। मुझे इसकी simple language और step-by-step explanation पसंद आई।"
+                    </p>
+                </div>
+                <div class="flex items-center gap-2.5 pt-2 border-t border-slate-100">
+                    <div class="w-8 h-8 rounded-full bg-creamGold-600 text-white font-extrabold text-xs flex items-center justify-center">PV</div>
+                    <span class="text-xs font-extrabold text-slate-900">Priya Verma</span>
+                </div>
+            </div>
+
+            <!-- Review 3 -->
+            <div class="soft-card rounded-2xl p-5 flex flex-col justify-between">
+                <div>
+                    <div class="text-creamGold-500 text-xs mb-2.5">★★★★★</div>
+                    <p class="text-xs text-slate-700 leading-relaxed mb-4">
+                        📘 "Product ideas से लेकर online selling तक, काफी useful information एक ही जगह पर दी गई है। इसे पढ़ने के बाद मुझे अपना digital product बनाने का process ज्यादा clear लगा।"
+                    </p>
+                </div>
+                <div class="flex items-center gap-2.5 pt-2 border-t border-slate-100">
+                    <div class="w-8 h-8 rounded-full bg-emeraldBrand-600 text-white font-extrabold text-xs flex items-center justify-center">AG</div>
+                    <span class="text-xs font-extrabold text-slate-900">Aman Gupta</span>
+                </div>
+            </div>
+
+            <!-- Review 4 -->
+            <div class="soft-card rounded-2xl p-5 flex flex-col justify-between">
+                <div>
+                    <div class="text-creamGold-500 text-xs mb-2.5">★★★★★</div>
+                    <p class="text-xs text-slate-700 leading-relaxed mb-4">
+                        🌟 "मैं काफी समय से online कुछ शुरू करना चाहती थी, but मुझे सही direction नहीं मिल रही थी। इस guide ने digital product business की basics को आसान तरीके से explain किया।"
+                    </p>
+                </div>
+                <div class="flex items-center gap-2.5 pt-2 border-t border-slate-100">
+                    <div class="w-8 h-8 rounded-full bg-teal-700 text-white font-extrabold text-xs flex items-center justify-center">NS</div>
+                    <span class="text-xs font-extrabold text-slate-900">Neha Singh</span>
+                </div>
+            </div>
+
+            <!-- Review 5 -->
+            <div class="soft-card rounded-2xl p-5 flex flex-col justify-between">
+                <div>
+                    <div class="text-creamGold-500 text-xs mb-2.5">★★★★★</div>
+                    <p class="text-xs text-slate-700 leading-relaxed mb-4">
+                        🎯 "इस guide में चीजें complicated नहीं बनाई गई हैं। Simple explanations और practical steps हैं, जिससे beginners को digital product बनाने और उसे online बेचने का idea समझ आता है।"
+                    </p>
+                </div>
+                <div class="flex items-center gap-2.5 pt-2 border-t border-slate-100">
+                    <div class="w-8 h-8 rounded-full bg-emeraldBrand-800 text-white font-extrabold text-xs flex items-center justify-center">RY</div>
+                    <span class="text-xs font-extrabold text-slate-900">Rohit Yadav</span>
+                </div>
+            </div>
+
+            <!-- Review 6 -->
+            <div class="soft-card rounded-2xl p-5 flex flex-col justify-between">
+                <div>
+                    <div class="text-creamGold-500 text-xs mb-2.5">★★★★★</div>
+                    <p class="text-xs text-slate-700 leading-relaxed mb-4">
+                        💡 "मुझे सबसे अच्छी बात यह लगी कि इसमें digital product journey को step-by-step explain किया गया है। अगर आप confused हैं कि कहाँ से start करना है, तो यह एक अच्छा learning resource है।"
+                    </p>
+                </div>
+                <div class="flex items-center gap-2.5 pt-2 border-t border-slate-100">
+                    <div class="w-8 h-8 rounded-full bg-amber-600 text-white font-extrabold text-xs flex items-center justify-center">AM</div>
+                    <span class="text-xs font-extrabold text-slate-900">Anjali Mishra</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- CUSTOMER RATING WIDGET (auto-saves in browser localStorage) -->
+        <div id="rate-box" class="soft-card rounded-3xl p-6 sm:p-7 mt-9 max-w-xl mx-auto text-center">
+            <h3 class="text-lg sm:text-xl font-extrabold text-emeraldBrand-900">⭐ आप भी Rating दें</h3>
+            <p class="text-xs text-slate-500 mt-1">Star पर click करते ही आपकी rating अपने-आप save हो जाएगी (1 से 5)</p>
+
+            <div id="star-row" class="flex items-center justify-center gap-1.5 mt-4" role="radiogroup" aria-label="Rating 1 to 5">
+                <button type="button" data-star="1" aria-label="1 star" class="rate-star text-4xl sm:text-5xl leading-none text-slate-300 transition hover:scale-110">★</button>
+                <button type="button" data-star="2" aria-label="2 stars" class="rate-star text-4xl sm:text-5xl leading-none text-slate-300 transition hover:scale-110">★</button>
+                <button type="button" data-star="3" aria-label="3 stars" class="rate-star text-4xl sm:text-5xl leading-none text-slate-300 transition hover:scale-110">★</button>
+                <button type="button" data-star="4" aria-label="4 stars" class="rate-star text-4xl sm:text-5xl leading-none text-slate-300 transition hover:scale-110">★</button>
+                <button type="button" data-star="5" aria-label="5 stars" class="rate-star text-4xl sm:text-5xl leading-none text-slate-300 transition hover:scale-110">★</button>
+            </div>
+            <p id="rate-msg" class="text-xs font-bold text-emeraldBrand-700 mt-2 min-h-[1.25rem]"></p>
+
+            <div id="rate-form" class="hidden mt-3 space-y-2.5 text-left">
+                <input id="rate-name" type="text" maxlength="40" placeholder="आपका नाम (optional)" class="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm focus:outline-none focus:border-emerald-500" />
+                <textarea id="rate-text" rows="3" maxlength="300" placeholder="अपना review लिखें (optional)" class="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm focus:outline-none focus:border-emerald-500"></textarea>
+                <button type="button" id="rate-save" class="w-full py-2.5 rounded-xl bg-emeraldBrand-700 hover:bg-emeraldBrand-800 text-white font-extrabold text-sm transition">✅ Review Save करें</button>
+            </div>
+        </div>
+
+        <!-- Customer's own saved review card -->
+        <div id="my-review-wrap" class="hidden max-w-xl mx-auto mt-5">
+            <div class="soft-card rounded-2xl p-5 border-2 border-emerald-200">
+                <div class="flex items-center justify-between mb-2">
+                    <span class="text-creamGold-500 text-sm" id="my-stars"></span>
+                    <span class="text-[10px] font-extrabold bg-emerald-100 text-emeraldBrand-800 px-2 py-0.5 rounded-full">आपका Review</span>
+                </div>
+                <p id="my-text" class="text-xs text-slate-700 leading-relaxed mb-3"></p>
+                <div class="flex items-center gap-2.5 pt-2 border-t border-slate-100">
+                    <div id="my-avatar" class="w-8 h-8 rounded-full bg-emeraldBrand-700 text-white font-extrabold text-xs flex items-center justify-center">U</div>
+                    <span id="my-name" class="text-xs font-extrabold text-slate-900"></span>
+                    <button type="button" id="my-clear" class="ml-auto text-[10px] font-bold text-slate-400 hover:text-red-500">हटाएं</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. SECTION: "❓ FAQ" (INTERACTIVE ACCORDION FROM SCREENSHOT 4) -->
+    <section id="faq-section" class="max-w-3xl mx-auto px-4 sm:px-6 py-12">
+        <div class="text-center mb-8">
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-emeraldBrand-900 inline-flex items-center gap-2">
+                <span>❓</span>
+                <span>FAQ</span>
+            </h2>
+            <div class="w-12 h-1 bg-emeraldBrand-600 mx-auto rounded-full mt-2"></div>
+        </div>
+
+        <div class="soft-card rounded-3xl divide-y divide-slate-100 overflow-hidden">
+            <!-- FAQ 1 (Open by default like screenshot 4) -->
+            <div class="faq-box open">
+                <button type="button" class="faq-btn w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-extrabold text-slate-900 text-xs sm:text-sm hover:bg-mintBg/60 transition">
+                    <span>🎁 Bonus क्या है और कैसे मिलेगा?</span>
+                    <i class="fa-solid fa-chevron-down faq-arrow text-emeraldBrand-600 transition-transform duration-300"></i>
+                </button>
+                <div class="faq-body px-6 pb-4 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                    🎁 <strong>Bonus: Launch Your First Meta Ad Campaign (PDF Workbook)</strong>। यह ₹149 और ₹199 – दोनों Packs के साथ Free मिलता है और Payment के बाद Main Guide के साथ ही Download Access मिल जाता है।
+                </div>
+            </div>
+
+            <!-- FAQ 2 -->
+            <div class="faq-box">
+                <button type="button" class="faq-btn w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-extrabold text-slate-900 text-xs sm:text-sm hover:bg-mintBg/60 transition">
+                    <span>⏱️ Product कब मिलेगा?</span>
+                    <i class="fa-solid fa-chevron-down faq-arrow text-emeraldBrand-600 transition-transform duration-300"></i>
+                </button>
+                <div class="faq-body px-6 pb-4 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                    ⚡ <strong>Instant Access!</strong> जैसे ही आप SuperProfile पर payment पूरा करते हैं, तुरंत आपकी screen और email पर direct download / Google Drive access link खुल जाता है।
+                </div>
+            </div>
+
+            <!-- FAQ 3 -->
+            <div class="faq-box">
+                <button type="button" class="faq-btn w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-extrabold text-slate-900 text-xs sm:text-sm hover:bg-mintBg/60 transition">
+                    <span>📦 ₹149 और ₹199 Pack में क्या अंतर है?</span>
+                    <i class="fa-solid fa-chevron-down faq-arrow text-emeraldBrand-600 transition-transform duration-300"></i>
+                </button>
+                <div class="faq-body px-6 pb-4 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                    <strong>₹149 Starter Pack</strong> में आपको Complete Step-by-Step Digital Guide + Free Meta Ad Campaign Workbook मिलती है। जबकि <strong>₹199 Complete Pro Bundle</strong> में Guide + Meta Ads Bonus के साथ <strong>100+ Ready-to-Sell Digital Products, Ad Creatives, Top 10 Profitable Niches और complete Marketing Strategies</strong> भी मिलती हैं।
+                </div>
+            </div>
+
+            <!-- FAQ 4 -->
+            <div class="faq-box">
+                <button type="button" class="faq-btn w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-extrabold text-slate-900 text-xs sm:text-sm hover:bg-mintBg/60 transition">
+                    <span>💳 क्या यह One-Time Payment है?</span>
+                    <i class="fa-solid fa-chevron-down faq-arrow text-emeraldBrand-600 transition-transform duration-300"></i>
+                </button>
+                <div class="faq-body px-6 pb-4 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                    जी हाँ! यह सिर्फ एक बार (One-Time) Payment है। इसके बाद कोई hidden charge या monthly subscription नहीं है, और आपको Lifetime Access मिलता है।
+                </div>
+            </div>
+
+            <!-- FAQ 5 -->
+            <div class="faq-box">
+                <button type="button" class="faq-btn w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-extrabold text-slate-900 text-xs sm:text-sm hover:bg-mintBg/60 transition">
+                    <span>📲 कौन से Payment Mode चलेंगे?</span>
+                    <i class="fa-solid fa-chevron-down faq-arrow text-emeraldBrand-600 transition-transform duration-300"></i>
+                </button>
+                <div class="faq-body px-6 pb-4 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                    आप PhonePe, Google Pay, Paytm, BHIM UPI, सभी Debit/Credit Cards और Net Banking से 100% सुरक्षित पेमेंट कर सकते हैं।
+                </div>
+            </div>
+
+            <!-- FAQ 6 -->
+            <div class="faq-box">
+                <button type="button" class="faq-btn w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-extrabold text-slate-900 text-xs sm:text-sm hover:bg-mintBg/60 transition">
+                    <span>📱 क्या मैं यह सब अपने Mobile Phone से कर सकता हूँ?</span>
+                    <i class="fa-solid fa-chevron-down faq-arrow text-emeraldBrand-600 transition-transform duration-300"></i>
+                </button>
+                <div class="faq-body px-6 pb-4 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                    हाँ बिल्कुल! इस Guide और Bundle को इस तरह डिज़ाइन किया गया है कि आप बिना लैपटॉप के भी अपने Smartphone से पूरा setup और selling शुरू कर सकें।
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. SECTION: "👤 About Me" (EXACT MATCH TO SCREENSHOT 5 + USER'S EXACT HINDI COPY & LUCKYE JOURNEY) -->
+    <section id="about-me" class="max-w-3xl mx-auto px-4 sm:px-6 py-12">
+        <div class="text-center mb-8">
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-emeraldBrand-900 inline-flex items-center gap-2">
+                <span>👤</span>
+                <span>About Me</span>
+            </h2>
+        </div>
+
+        <div class="soft-card rounded-3xl p-6 sm:p-9 space-y-6">
+
+            <!-- Creator Profile Row -->
+            <div class="flex flex-col sm:flex-row items-center gap-5">
+                <!-- =====================================================================
+                     CREATOR AVATAR IMAGE: Paste your photo path/URL inside src="..."
+                     (e.g., src="images/luckye-photo.jpg" or src="https://...")
+                ===================================================================== -->
+                <div class="shrink-0">
+                    <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-full p-1 bg-gradient-to-tr from-emeraldBrand-600 via-emerald-400 to-creamGold-500 shadow-lg overflow-hidden">
+                        <img src="luckye.png" alt="Luckye" class="w-full h-full rounded-full object-cover bg-white" />
+                    </div>
+                </div>
+
+                <div class="text-center sm:text-left">
+                    <h3 class="text-lg sm:text-xl font-extrabold text-slate-900">
+                        👋 Hello, I'm <span class="text-emeraldBrand-700">Luckye!</span>
+                    </h3>
+                    <p class="text-xs sm:text-sm font-bold text-slate-700 mt-1">
+                        Welcome to My Digital Learning Space! 🚀
+                    </p>
+                </div>
+            </div>
+
+            <!-- User's Exact Intro Text -->
+            <div class="space-y-3 text-xs sm:text-sm text-slate-700 leading-relaxed">
+                <p>
+                    मैंने इस Digital Guide को अपने अनुभव, सीखने और खुद चीजों को समझने की प्रक्रिया के आधार पर डिजाइन किया है।
+                </p>
+                <p>
+                    जब कोई व्यक्ति पहली बार Digital Products की दुनिया में आता है, तो उसके मन में कई सवाल होते हैं:
+                </p>
+            </div>
+
+            <!-- 7 Stacked Question Pill Bars (Exact Screenshot 5 Style) -->
+            <div class="space-y-2.5">
+                <div class="bg-mintSoft/90 border border-mintBorder rounded-xl px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-800 flex items-center gap-2.5">
+                    <span>❓</span>
+                    <span>Digital Product क्या होता है?</span>
+                </div>
+                <div class="bg-mintSoft/90 border border-mintBorder rounded-xl px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-800 flex items-center gap-2.5">
+                    <span>💡</span>
+                    <span>अपना पहला Digital Product कैसे बनाएं?</span>
+                </div>
+                <div class="bg-mintSoft/90 border border-mintBorder rounded-xl px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-800 flex items-center gap-2.5">
+                    <span>🎯</span>
+                    <span>सही Product Idea कैसे चुनें?</span>
+                </div>
+                <div class="bg-mintSoft/90 border border-mintBorder rounded-xl px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-800 flex items-center gap-2.5">
+                    <span>🛒</span>
+                    <span>अपना Product Online कैसे बेचें?</span>
+                </div>
+                <div class="bg-mintSoft/90 border border-mintBorder rounded-xl px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-800 flex items-center gap-2.5">
+                    <span>📢</span>
+                    <span>Customers तक कैसे पहुंचें?</span>
+                </div>
+                <div class="bg-mintSoft/90 border border-mintBorder rounded-xl px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-800 flex items-center gap-2.5">
+                    <span>📈</span>
+                    <span>Marketing और Promotion कैसे करें?</span>
+                </div>
+                <div class="bg-mintSoft/90 border border-mintBorder rounded-xl px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-800 flex items-center gap-2.5">
+                    <span>💰</span>
+                    <span>पहली Sale लाने के लिए कौन-सी Strategies अपनाएं?</span>
+                </div>
+            </div>
+
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                इन्हीं सवालों को ध्यान में रखकर मैंने इस गाइड को आसान और सरल भाषा में तैयार किया है।
+            </p>
+
+            <!-- Sub-block: 🎯 What Will You Learn? (2-Column Grid of 8 Pills) -->
+            <div class="pt-2">
+                <h4 class="text-base sm:text-lg font-extrabold text-emeraldBrand-800 mb-1.5 flex items-center gap-2">
+                    <span>🎯</span>
+                    <span>What Will You Learn?</span>
+                </h4>
+                <p class="text-xs sm:text-sm text-slate-700 mb-3.5">
+                    इस गाइड में आपको Step-by-Step समझने को मिलेगा:
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                    <div class="bg-mintSoft/80 border border-mintBorder rounded-xl px-3.5 py-2.5 text-xs font-semibold text-slate-800 flex items-center gap-2">
+                        <span>📚</span>
+                        <span>Digital Products की पूरी जानकारी।</span>
+                    </div>
+                    <div class="bg-mintSoft/80 border border-mintBorder rounded-xl px-3.5 py-2.5 text-xs font-semibold text-slate-800 flex items-center gap-2">
+                        <span>💡</span>
+                        <span>सही Niche और Product Idea चुनना।</span>
+                    </div>
+                    <div class="bg-mintSoft/80 border border-mintBorder rounded-xl px-3.5 py-2.5 text-xs font-semibold text-slate-800 flex items-center gap-2">
+                        <span>🛠️</span>
+                        <span>अपना Digital Product तैयार करना।</span>
+                    </div>
+                    <div class="bg-mintSoft/80 border border-mintBorder rounded-xl px-3.5 py-2.5 text-xs font-semibold text-slate-800 flex items-center gap-2">
+                        <span>🚀</span>
+                        <span>Product को Online Launch करना।</span>
+                    </div>
+                    <div class="bg-mintSoft/80 border border-mintBorder rounded-xl px-3.5 py-2.5 text-xs font-semibold text-slate-800 flex items-center gap-2">
+                        <span>🌐</span>
+                        <span>Website और Selling Process समझना।</span>
+                    </div>
+                    <div class="bg-mintSoft/80 border border-mintBorder rounded-xl px-3.5 py-2.5 text-xs font-semibold text-slate-800 flex items-center gap-2">
+                        <span>📢</span>
+                        <span>Marketing और Promotion Strategies।</span>
+                    </div>
+                    <div class="bg-mintSoft/80 border border-mintBorder rounded-xl px-3.5 py-2.5 text-xs font-semibold text-slate-800 flex items-center gap-2">
+                        <span>🎯</span>
+                        <span>Potential Customers तक पहुंचना।</span>
+                    </div>
+                    <div class="bg-mintSoft/80 border border-mintBorder rounded-xl px-3.5 py-2.5 text-xs font-semibold text-slate-800 flex items-center gap-2">
+                        <span>💰</span>
+                        <span>पहली Sale प्राप्त करने के लिए Actionable Strategies।</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sub-block: 🔥 My Journey – From ₹120 to ₹1,20,000! (Luckye's Story) -->
+            <div class="bg-gradient-to-br from-emerald-50 to-creamGold-50 border border-emerald-200 rounded-2xl p-5 space-y-2.5">
+                <h4 class="text-base sm:text-lg font-extrabold text-emeraldBrand-900">
+                    🔥 My Journey – From ₹120 to ₹1,20,000!
+                </h4>
+                <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                    मैंने Digital Products Selling और Dropshipping से अपनी शुरुआत की थी। मुझे याद है, जब मैंने एक दिन सिर्फ ₹120 कमाए थे और मेरे दोस्त ने ₹80 कमाने पर मेरा मजाक उड़ाया था। उसकी वह हँसी मैंने अपनी Motivation बना ली।
+                </p>
+                <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                    आज अपनी मेहनत, सीखने और लगातार Experiments करने के बाद मैं लगभग <strong class="text-emeraldBrand-800">₹1,20,000 प्रति महीने</strong> की कमाई के स्तर तक पहुँचा हूँ।
+                </p>
+                <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                    अब मैं अपना पूरा Experience, 100+ Digital Products, Ad Creatives और Marketing Strategies आपके साथ शेयर कर रहा हूँ, ताकि आप भी अपना Digital Business शुरू कर सकें।
+                </p>
+                <p class="text-xs sm:text-sm font-bold text-slate-900">
+                    मैं आपको Resources और Guidance दूँगा, शुरुआत आपको करनी है! 🚀
+                </p>
+            </div>
+
+            <!-- Sub-block: 💡 My Mission (Exact Screenshot 5 Match) -->
+            <div class="pt-1 space-y-3">
+                <h4 class="text-base sm:text-lg font-extrabold text-emeraldBrand-800 flex items-center gap-2">
+                    <span>💡</span>
+                    <span>My Mission</span>
+                </h4>
+                <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                    मेरा उद्देश्य है कि कोई भी Beginner इस पूरी प्रक्रिया को आसानी से समझ सके।
+                </p>
+                <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                    मैंने कोशिश की है कि हर जरूरी जानकारी सरल भाषा में मिले, ताकि आपको यह समझने में परेशानी न हो कि शुरुआत कहां से करनी है, क्या करना है और कैसे आगे बढ़ना है।
+                </p>
+
+                <!-- Warm Cream-Gold Callout Box -->
+                <div class="bg-creamGold-100/90 border border-creamGold-200 rounded-xl p-3.5 text-xs sm:text-sm text-slate-800 font-medium">
+                    📖 इस गाइड को केवल पढ़ें नहीं, बल्कि इस में बताई गई चीजों को <strong>Step-by-Step लागू भी करें।</strong>
+                </div>
+
+                <!-- Centered Signature -->
+                <div class="text-center pt-4 space-y-1.5">
+                    <p class="text-xs sm:text-sm font-extrabold text-emeraldBrand-800">
+                        🌟 Remember: Every Expert Was Once a Beginner!
+                    </p>
+                    <p class="text-xs sm:text-sm font-bold text-slate-800">
+                        ❤️ Thank You for Being Here!
+                    </p>
+                    <p class="text-sm sm:text-base font-extrabold text-emeraldBrand-700">
+                        – Luckye
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="max-w-4xl mx-auto px-4 sm:px-6 pt-4 pb-8 text-center text-xs text-slate-500">
+        <p class="mb-2">
+            Disclaimer: Earnings depend on your consistent learning, implementation, and marketing efforts. We provide genuine step-by-step digital guides, resources, and templates.
+        </p>
+        <p class="font-bold text-emeraldBrand-900">
+            © 2026 Luckye Digital Learning Space • All Rights Reserved
+        </p>
+    </footer>
+
+    <!-- FLOATING WHATSAPP / QUICK HELP BUTTON (BOTTOM RIGHT LIKE SCREENSHOT 2) -->
+    <a href="#pack-selector" title="Get Instant Access" class="fixed bottom-20 md:bottom-6 right-4 z-40 w-12 h-12 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white shadow-xl flex items-center justify-center text-2xl transition transform hover:scale-105">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- STICKY MOBILE BOTTOM CHECKOUT BAR -->
+    <div class="fixed bottom-0 inset-x-0 z-40 md:hidden bg-white/95 backdrop-blur-md border-t border-mintBorder px-4 py-2.5 shadow-[0_-8px_20px_rgba(5,150,105,0.1)]">
+        <div class="flex items-center justify-between gap-3">
+            <div>
+                <span class="block text-[10px] font-extrabold text-emeraldBrand-700 uppercase">Selected Pack + Free Bonus</span>
+                <div class="flex items-baseline gap-1.5">
+                    <span id="mobile-bar-price" class="text-xl font-extrabold text-slate-900">₹199</span>
+                    <span id="mobile-bar-old" class="text-xs text-slate-400 line-through">₹1,499</span>
+                </div>
+            </div>
+            <a id="mobile-bar-btn" href="https://superprofile.bio/vp/S4AX9BYO" target="_blank" rel="noopener noreferrer" class="cta-pill-btn px-5 py-2.5 rounded-full text-white font-extrabold text-xs sm:text-sm flex items-center gap-1.5">
+                <span>मुझे यह गाइड चाहिए</span>
+                <i class="fa-solid fa-arrow-right text-xs"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT: PACK SWITCHER, IMAGE PREVIEW UPLOADER, TIMER & FAQ ACCORDION -->
+    <script>
+        // SuperProfile Checkout URLs
+        const LINKS = {
+            149: 'https://superprofile.bio/vp/jq9tyVCo',
+            199: 'https://superprofile.bio/vp/S4AX9BYO'
+        };
+
+        // 1. Interactive ₹149 / ₹199 Pack Selector
+        function selectPack(price) {
+            const card149 = document.getElementById('pack-card-149');
+            const card199 = document.getElementById('pack-card-199');
+            const radio149 = document.getElementById('radio-149');
+            const radio199 = document.getElementById('radio-199');
+
+            const displayPrice = document.getElementById('display-price');
+            const displayOldPrice = document.getElementById('display-old-price');
+            const btnPriceTag = document.getElementById('btn-price-tag');
+            const secBtnPrice = document.getElementById('sec-btn-price');
+            const mobileBarPrice = document.getElementById('mobile-bar-price');
+            const mobileBarOld = document.getElementById('mobile-bar-old');
+
+            const primaryBtn = document.getElementById('primary-checkout-btn');
+            const secondaryBtn = document.getElementById('secondary-checkout-btn');
+            const mobileBarBtn = document.getElementById('mobile-bar-btn');
+
+            if (price === 149) {
+                card149.classList.add('pack-option-active');
+                card199.classList.remove('pack-option-active');
+
+                radio149.classList.replace('border-slate-300', 'border-emeraldBrand-600');
+                radio149.querySelector('span').classList.remove('hidden');
+
+                radio199.classList.replace('border-emeraldBrand-600', 'border-slate-300');
+                radio199.querySelector('span').classList.add('hidden');
+
+                displayPrice.textContent = '₹149';
+                displayOldPrice.textContent = '₹999';
+                btnPriceTag.textContent = '₹149';
+                secBtnPrice.textContent = '₹149';
+                mobileBarPrice.textContent = '₹149';
+                mobileBarOld.textContent = '₹999';
+
+                primaryBtn.href = LINKS[149];
+                secondaryBtn.href = LINKS[149];
+                mobileBarBtn.href = LINKS[149];
+            } else {
+                card199.classList.add('pack-option-active');
+                card149.classList.remove('pack-option-active');
+
+                radio199.classList.replace('border-slate-300', 'border-emeraldBrand-600');
+                radio199.querySelector('span').classList.remove('hidden');
+
+                radio149.classList.replace('border-emeraldBrand-600', 'border-slate-300');
+                radio149.querySelector('span').classList.add('hidden');
+
+                displayPrice.textContent = '₹199';
+                displayOldPrice.textContent = '₹1,499';
+                btnPriceTag.textContent = '₹199';
+                secBtnPrice.textContent = '₹199';
+                mobileBarPrice.textContent = '₹199';
+                mobileBarOld.textContent = '₹1,499';
+
+                primaryBtn.href = LINKS[199];
+                secondaryBtn.href = LINKS[199];
+                mobileBarBtn.href = LINKS[199];
+            }
+        }
+
+        // 2. Mini Description / Benefits Tab Switcher
+        function switchMiniTab(tab) {
+            const descBtn = document.getElementById('tab-desc-btn');
+            const benBtn = document.getElementById('tab-ben-btn');
+            const descContent = document.getElementById('tab-desc-content');
+            const benContent = document.getElementById('tab-ben-content');
+
+            if (tab === 'desc') {
+                descBtn.classList.add('border-emeraldBrand-600', 'text-emeraldBrand-700');
+                descBtn.classList.remove('border-transparent', 'text-slate-500');
+                benBtn.classList.remove('border-emeraldBrand-600', 'text-emeraldBrand-700');
+                benBtn.classList.add('border-transparent', 'text-slate-500');
+                descContent.classList.remove('hidden');
+                benContent.classList.add('hidden');
+            } else {
+                benBtn.classList.add('border-emeraldBrand-600', 'text-emeraldBrand-700');
+                benBtn.classList.remove('border-transparent', 'text-slate-500');
+                descBtn.classList.remove('border-emeraldBrand-600', 'text-emeraldBrand-700');
+                descBtn.classList.add('border-transparent', 'text-slate-500');
+                benContent.classList.remove('hidden');
+                descContent.classList.add('hidden');
+            }
+        }
+
+        // 3. Countdown Timer (03:27:50) & FAQ Accordion
+        document.addEventListener('DOMContentLoaded', () => {
+            let remaining = (3 * 3600) + (27 * 60) + 50;
+            const clockEl = document.getElementById('countdown-clock');
+
+            setInterval(() => {
+                const hrs = Math.floor(remaining / 3600);
+                const mins = Math.floor((remaining % 3600) / 60);
+                const secs = remaining % 60;
+
+                if (clockEl) {
+                    clockEl.textContent =
+                        String(hrs).padStart(2, '0') + ':' +
+                        String(mins).padStart(2, '0') + ':' +
+                        String(secs).padStart(2, '0');
+                }
+                if (remaining > 0) remaining--;
+                else remaining = (3 * 3600) + (27 * 60) + 50;
+            }, 1000);
+
+            // FAQ Accordion
+            const faqBoxes = document.querySelectorAll('.faq-box');
+            faqBoxes.forEach(box => {
+                box.querySelector('.faq-btn').addEventListener('click', () => {
+                    const isOpen = box.classList.contains('open');
+                    faqBoxes.forEach(b => b.classList.remove('open'));
+                    if (!isOpen) box.classList.add('open');
+                });
+            });
+        });
+
+        // 4. Customer Rating (1-5) - auto-saved in this browser (localStorage)
+        (function () {
+            var KEY = 'sdp_customer_rating_v1';
+            var BASE_COUNT = 19, BASE_SUM = 19 * 5;
+            var LABELS = ['', '😕 Poor', '🙂 Okay', '👍 Good', '😊 Very Good', '🤩 Excellent'];
+
+            function load() { try { return JSON.parse(localStorage.getItem(KEY)) || null; } catch (e) { return null; } }
+            function save(d) { try { localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) {} }
+            function clearData() { try { localStorage.removeItem(KEY); } catch (e) {} }
+            function stars(n) { return '★'.repeat(n) + '☆'.repeat(5 - n); }
+
+            function paint(n) {
+                document.querySelectorAll('.rate-star').forEach(function (b) {
+                    var on = Number(b.dataset.star) <= n;
+                    b.classList.toggle('text-amber-400', on);
+                    b.classList.toggle('text-slate-300', !on);
+                });
+            }
+
+            function render() {
+                var d = load();
+                var count = BASE_COUNT + (d ? 1 : 0);
+                var avg = (BASE_SUM + (d ? d.stars : 0)) / count;
+                document.querySelectorAll('.js-avg-num').forEach(function (e) { e.textContent = avg.toFixed(1); });
+                document.querySelectorAll('.js-rev-count').forEach(function (e) { e.textContent = count; });
+                document.querySelectorAll('.js-avg-stars').forEach(function (e) { e.textContent = stars(Math.round(avg)); });
+
+                var form = document.getElementById('rate-form');
+                var wrap = document.getElementById('my-review-wrap');
+                var msg = document.getElementById('rate-msg');
+                if (d) {
+                    paint(d.stars);
+                    msg.textContent = LABELS[d.stars] + ' — आपकी ' + d.stars + '/5 rating save हो गई ✔';
+                    form.classList.remove('hidden');
+                    document.getElementById('rate-name').value = d.name || '';
+                    document.getElementById('rate-text').value = d.text || '';
+                    wrap.classList.remove('hidden');
+                    document.getElementById('my-stars').textContent = stars(d.stars);
+                    var nm = d.name || 'Verified Customer';
+                    document.getElementById('my-name').textContent = nm;
+                    document.getElementById('my-avatar').textContent = nm.trim().charAt(0).toUpperCase();
+                    document.getElementById('my-text').textContent = d.text || '(सिर्फ rating दी गई है)';
+                } else {
+                    paint(0);
+                    msg.textContent = '';
+                    form.classList.add('hidden');
+                    wrap.classList.add('hidden');
+                }
+            }
+
+            document.addEventListener('DOMContentLoaded', function () {
+                document.querySelectorAll('.rate-star').forEach(function (b) {
+                    b.addEventListener('mouseenter', function () { paint(Number(b.dataset.star)); });
+                    b.addEventListener('mouseleave', function () { var d = load(); paint(d ? d.stars : 0); });
+                    b.addEventListener('click', function () {
+                        var d = load() || {};
+                        d.stars = Number(b.dataset.star);
+                        d.ts = Date.now();
+                        save(d);       // auto-save on star click
+                        render();
+                    });
+                });
+                document.getElementById('rate-save').addEventListener('click', function () {
+                    var d = load();
+                    if (!d) return;
+                    d.name = document.getElementById('rate-name').value.trim();
+                    d.text = document.getElementById('rate-text').value.trim();
+                    save(d);
+                    render();
+                });
+                document.getElementById('my-clear').addEventListener('click', function () {
+                    clearData();
+                    document.getElementById('rate-name').value = '';
+                    document.getElementById('rate-text').value = '';
+                    render();
+                });
+                render();
+            });
+        })();
+
+        // 5. Live visitors counter: har ~3 sec me chhota change (+/-1 ya +/-2), jaise 13 -> 11/12/14/15
+        (function () {
+            var MIN = 5, MAX = 30;
+            var n = 19;
+            function tick() {
+                var el = document.getElementById('live-count');
+                if (el) {
+                    var step = Math.random() < 0.65 ? 1 : 2;
+                    var dir = Math.random() < 0.5 ? -1 : 1;
+                    if (n + dir * step < MIN) dir = 1;
+                    if (n + dir * step > MAX) dir = -1;
+                    n = n + dir * step;
+                    el.textContent = n;
+                }
+                setTimeout(tick, 2500 + Math.random() * 1000);
+            }
+            document.addEventListener('DOMContentLoaded', function () {
+                setTimeout(tick, 3000);
+            });
+        })();
+    </script>
+</body>
+</html>
